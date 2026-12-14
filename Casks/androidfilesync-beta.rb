@@ -1,6 +1,6 @@
 cask "androidfilesync-beta" do
-  version "2.4.0-beta"
-  sha256 "359c770c2d048a0874d4f3bfa8e16af00d02fff26bb392af4e9570d94bacbf5d" 
+  version "2.4.0-beta.2"
+  sha256 "4c52d611fcee3c3988caf2eda9cfa299e5465c9c8cc6f91e4b07ec338faca43c" 
   url "https://github.com/Santosh7017/AndroidFileSync/releases/download/v#{version}/AndroidFileSync.dmg"
   name "AndroidFileSync Beta"
   desc "Free, native macOS app to transfer files and manage Android devices over WiFi or USB (Beta)"
